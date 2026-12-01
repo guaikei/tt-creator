@@ -6,6 +6,11 @@ name: tt-creator
 description: "TikTok达人创作者数据只读技能：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "TikTok达人创作者数据｜作者标识·主页·评论者·内容归属"
+display_name_en: "TikTok Creator"
+description_zh: "TikTok达人创作者数据只读技能：search-cli.js 按 --keyword 搜视频，--sort 0 相关度/1 最多点赞，--time 0/1/7/30/90/180 时间窗，--limit 控条数；结果含 aweme_id、author_id、author_nickname、author_sec_uid、author_avatar、author_url、author_follower_count 等主页字段。comment-cli.js 按视频链接或 aweme_id 拉评论，返回 user_id、user_nickname、user_sec_uid、user_url 等评论者字段；post-cli.js 按 @用户名或 sec_uid 拉博主作品，--sort 0 最新/1 最热。作品列表无单独博主信息对象，粉丝数来自搜索结果。stdout 纯 JSON，不登录不发布。按量 Token 单次最多 10000 条；包月 Token 搜索/作品最多 30、评论最多 40，超限 PLAN_LIMIT。触发词：TikTok达人创作者、tiktok creator data。"
+description_en: "Read-only TikTok creator public data skill: search-cli.js searches videos by --keyword with --sort (0 relevance, 1 most-liked), --time windows (0/1/7/30/90/180 days) and --limit; results include aweme_id, desc, digg_count, play_count, comment_count, author_id, author_uid, author_nickname, author_sec_uid, author_avatar, author_url, author_follower_count and author_following_count. comment-cli.js fetches comments by video URL or aweme_id with commenter fields user_id, user_uid, user_nickname, user_sec_uid and user_url; post-cli.js fetches a creator's videos by @username or sec_uid with --sort 0 for latest and 1 for most popular. The post list has no separate creator info object; follower counts come from search results. Outputs structured JSON on stdout, logs on stderr, zero third-party dependencies, no login, posting or downloads. Pay-as-you-go cap: 10000 rows per call; monthly plan allows 30 results for search/posts and 40 for comments, overage returns PLAN_LIMIT."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
